@@ -2,20 +2,21 @@
   <img src="header.svg" alt="Geometric Engineering Portfolio" width="100%">
 </div>
 
-## About Me
+## `01` — About Me
 
 Application engineer building practical software across iOS and the web.
 I design and develop applications end to end — from structure and interface
 to automation that removes repetitive work — and use AI-assisted development
 as a tool, with verification and maintainability kept in human hands.
 
+- **Professional work:** application development (details not published)
+- **Personal development:** iOS apps, browser extensions, personal automation hubs
 - **Focus:** iOS Application Development / Web Application Development
-- **Interests:** System Design, Automation, AI-assisted Development
 - **Approach:** verified facts over speculation; clear judgments; work that does not sell time
 
 <img src="divider.svg" width="100%">
 
-## Tech Stack
+## `02` — Tech Stack
 
 | Module | Technologies |
 |---|---|
@@ -29,21 +30,38 @@ as a tool, with verification and maintainability kept in human hands.
 
 <img src="divider.svg" width="100%">
 
-## Featured Projects
+## `03` — Featured Projects
 
-| Project | Overview | Stack | Status |
-|---|---|---|---|
-| **TouchPictureBook** | Interactive picture-book app for children on iPhone | Swift / SwiftUI | In development |
-| **ClearBrowse** | iOS bookmark manager with folder lock and in-app browser | Swift / SwiftUI | In preparation |
-| **ITS Reservation Manager** | Chrome extension supporting vacancy monitoring workflows | JavaScript | Personal tool |
-| **Personal Hub** | Personal dashboards for research, life-support and market monitoring | Web / Automation | In operation |
+### ▣ TouchPictureBook
+Interactive picture-book app for children on iPhone, with touch-based play
+and a warm, hand-crafted visual style.
+- **Stack:** Swift / SwiftUI / SpriteKit
+- **Status:** In development
+- **Link:** [Repository](https://github.com/shirokaneyst777-ops/TouchPictureBook)
 
-> Project details are limited to what can be published. Screenshots and
-> store links will be added as each project is released.
+### ▣ ClearBrowse
+iOS bookmark manager with folder lock, passcode and biometric unlock,
+an in-app browser with ad blocking, thumbnails, memos and tags.
+- **Stack:** Swift / SwiftUI / WebKit
+- **Status:** In preparation for release
+
+### ▣ ITS Reservation Manager
+Chrome extension supporting vacancy monitoring workflows, with a playful
+status-linked companion interface in development.
+- **Stack:** JavaScript / Chrome Extension
+- **Status:** Personal tool, in use
+
+### ▣ Personal Hubs
+Separate personal dashboards, each with its own purpose: a Research Hub
+for AI-industry intelligence, a Life Hub for household support programs,
+and a Market Hub morning edition for market news. Built as structured,
+phone-first information systems with scheduled research workflows.
+- **Stack:** Web / Automation / AI-assisted Development
+- **Status:** In operation (private)
 
 <img src="divider.svg" width="100%">
 
-## Engineering Philosophy
+## `04` — Engineering Philosophy
 
 - **Solve the user's actual problem** — practicality before decoration.
 - **Design for maintainability** — structure first, so change stays cheap.
@@ -53,10 +71,9 @@ as a tool, with verification and maintainability kept in human hands.
 
 <img src="divider.svg" width="100%">
 
-## GitHub Activity
+## `05` — GitHub Activity
 
-Activity is shown by GitHub's contribution graph on this profile.
-No inflated statistics, no external tracking services — just the work.
+See the contribution graph on this profile for recent activity.
 
 <div align="center">
   <sub>Geometric Engineering Portfolio · Structure / Precision / Care</sub>
