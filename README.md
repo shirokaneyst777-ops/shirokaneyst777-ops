@@ -2,7 +2,7 @@
   <img src="header.svg" alt="Geometric Engineering Portfolio" width="100%">
 </div>
 
-<div align="center">**日本語** | [English](README_EN.md)</div>
+**日本語** | [English](README_EN.md)
 
 ## `01` — About Me
 
